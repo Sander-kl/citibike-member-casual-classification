@@ -1,0 +1,23 @@
+# Python 3.11.18
+# Versions as installed in the conda environment used on GPU4EDU
+# (citibike-thesis). The GPU runs used the CUDA 12.6 build of PyTorch:
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+
+numpy==2.4.6
+pandas==3.1.0
+pyarrow==26.0.0
+scipy==1.17.1
+scikit-learn==1.9.1
+xgboost==3.2.0
+lightgbm==4.7.0
+torch==2.14.1
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+requests==2.34.2
+carbontracker==2.4.7
+
+# Only needed for data_preparation/05_load_acs.py (spatial join); these
+# were not installed on GPU4EDU, so their versions are not pinned here.
+geopandas
+shapely
